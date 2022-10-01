@@ -10,7 +10,7 @@ Temas de debate:
 
 # 20/9 meeting zoom - 2da. reunión. Duración aproximada: 30 minutos.
 Temas de debate:
- *Definición y selección de los dos proyectos a presentarse para ser evaluados por el equipo docente.
+ * Definición y selección de los dos proyectos a presentarse para ser evaluados por el equipo docente.
 
 # 30/9 meeting zoom. 3er reunión. Duración aproximada: 60 minutos.
 Temas de debate:

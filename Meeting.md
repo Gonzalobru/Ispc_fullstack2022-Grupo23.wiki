@@ -16,7 +16,7 @@ Temas de debate:
 Temas de debate:
  * Definición de los detalles finales de la documentación Ieee-830
  * US 
- * Ceración de la tabla de proyecto (Project Backlog)
+ * Creación de la tabla de proyecto (Project Backlog)
 
 
 ![image](https://user-images.githubusercontent.com/106555545/193149462-37c9688a-9e15-40bd-9487-16593f4afadc.png)

@@ -1,1 +1,1 @@
-Bienvenidos a el equipo de desarrollo de... Def <Programando el futuro> Comenzar()
+Bienvenidos al equipo de desarrollo... Def <Programando el futuro> Comenzar()

@@ -8,20 +8,22 @@ Temas de debate:
  * Presentación de los integrantes
  * Posibles proyectos a trabajar
 
-# 20/9 meeting zoom - 2da. reunión. Duración aproximada: 30 minutos.
+# 20/9 Sprint planning (Sprint-0) - 2da. reunión. Duración aproximada: 30 minutos.
 Temas de debate:
  * Definición y selección de los dos proyectos a presentarse para ser evaluados por el equipo docente.
 
-# 30/9 meeting zoom. 3er reunión. Duración aproximada: 60 minutos.
+# 30/9 Sprint Review (Sprint-0) 3er reunión. Duración aproximada: 60 minutos.
 Temas de debate:
  * Definición de los detalles finales de la documentación Ieee-830
  * US 
  * Creación de la tabla de proyecto (Project Backlog)
+ 
 
-## 11/10 meeting zoom. 4ta reunión. Duración aproximada: 50 minutos.
+# 11/10 Sprint Planning (Sprint-1). 4ta reunión. Duración aproximada: 50 minutos.
 Temas de debate:
  * Revisión de diferentes diagramas de clases y esquema de base de datos relacional planteados sobre el proyecto.
  * Planteo y determinación de la división de trabajo en subgrupos para el Back y el Front del sprint-1
+ * Actualización del Project
  
 
 

@@ -18,6 +18,13 @@ Temas de debate:
  * US 
  * Creación de la tabla de proyecto (Project Backlog)
 
+## 11/10 meeting zoom. 4ta reunión. Duración aproximada: 50 minutos.
+Temas de debate:
+ * Revisión de diferentes diagramas de clases y esquema de base de datos relacional planteados sobre el proyecto.
+ * Planteo y determinación de la división de trabajo en subgrupos para el Back y el Front del sprint-1
+ 
+
+
 
 ![image](https://user-images.githubusercontent.com/106555545/193149462-37c9688a-9e15-40bd-9487-16593f4afadc.png)
 

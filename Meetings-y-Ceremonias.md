@@ -24,6 +24,13 @@ Temas de debate:
  * Revisión de diferentes diagramas de clases y esquema de base de datos relacional planteados sobre el proyecto.
  * Planteo y determinación de la división de trabajo en subgrupos para el Back y el Front del sprint-1
  * Actualización del Project
+
+# 12/10 Sprint Planning
+Se realizaron las siguientes actividades para el maquetado del sitio web:
+
+ * Se analizaron diferentes sitios web para tener modelos de referencias.
+ * Se establecieron logotipo, colores , secciones de la pagina web.
+ * Realización del brainstorming
  
 
 

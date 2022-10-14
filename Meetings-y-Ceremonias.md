@@ -12,7 +12,7 @@ Temas de debate:
 Temas de debate:
  * Definición y selección de los dos proyectos a presentarse para ser evaluados por el equipo docente.
 
-# 30/9 Sprint Review (Sprint-0) 3er reunión. Duración aproximada: 60 minutos.
+# 30/9 Sprint retrospective (Sprint-0) 3er reunión. Duración aproximada: 60 minutos.
 Temas de debate:
  * Definición de los detalles finales de la documentación Ieee-830
  * US 
@@ -32,7 +32,7 @@ Se llevaron a cabo por el grupo de trabajo del front-end las siguientes activida
  * Se establecieron logotipo, colores , secciones de la pagina web.
  * Realización del brainstorming
 
-# 14/10 Sprint Review (Sprint-1). 5ta reunión. Duración aproximada: 90 minutos.
+# 14/10 Sprint Retrospective (Sprint-1). 5ta reunión. Duración aproximada: 90 minutos.
 Se llevaron a cabo por el grupo de trabajo del Back-end las siguientes actividades:
  * Finalización y revisión final del modelado entidad-relación para la base de datos del sistema.
  * Finalización y revisión  del diagrama de clases UML del sistema.

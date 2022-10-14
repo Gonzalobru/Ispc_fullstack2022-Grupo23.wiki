@@ -1,4 +1,4 @@
-# 12/10 Reunion del equipo de Front end.
+
 
 Se realizaron las siguientes actividades:
 

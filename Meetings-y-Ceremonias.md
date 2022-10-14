@@ -26,11 +26,19 @@ Temas de debate:
  * Actualización del Project
 
 # 12/10 Sprint Planning (Sprint-1). 5ta reunión. Duración aproximada: 60 minutos.
-Se realizaron las siguientes actividades para el maquetado del sitio web:
+Se llevaron a cabo por el grupo de trabajo del front-end las siguientes actividades para el maquetado del sitio web:
 
  * Se analizaron diferentes sitios web para tener modelos de referencias.
  * Se establecieron logotipo, colores , secciones de la pagina web.
  * Realización del brainstorming
+
+# 14/10 Sprint Review (Sprint-1). 5ta reunión. Duración aproximada: 90 minutos.
+Se llevaron a cabo por el grupo de trabajo del Back-end las siguientes actividades:
+ * Finalización y revisión final del modelado entidad-relación para la base de datos del sistema.
+ * Finalización y revisión  del diagrama de clases UML del sistema.
+
+
+
  
 
 

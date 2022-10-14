@@ -25,7 +25,7 @@ Temas de debate:
  * Planteo y determinación de la división de trabajo en subgrupos para el Back y el Front del sprint-1
  * Actualización del Project
 
-# 12/10 Sprint Planning
+# 12/10 Sprint Planning (Sprint-1). 5ta reunión. Duración aproximada: 60 minutos.
 Se realizaron las siguientes actividades para el maquetado del sitio web:
 
  * Se analizaron diferentes sitios web para tener modelos de referencias.

@@ -36,6 +36,7 @@ Se llevaron a cabo por el grupo de trabajo del front-end las siguientes activida
 Se llevaron a cabo por el grupo de trabajo del Back-end las siguientes actividades:
  * Finalización y revisión final del modelado entidad-relación para la base de datos del sistema.
  * Finalización y revisión  del diagrama de clases UML del sistema.
+
 # 15/10 Sprint Planning (Sprint-1). 6ta reunión. Duración aproximada: 90 minutos.
 En la siguiente reunión se llevo a cabo la presentación de bocetos por partes del grupo frontend y en conjunto con los integrantes de ambos grupos llegamos a la conclusión de realizar algunas modificaciones dando así otro enfoque, pero manteniendo el proyecto que fue planteado desde un inicio.
 

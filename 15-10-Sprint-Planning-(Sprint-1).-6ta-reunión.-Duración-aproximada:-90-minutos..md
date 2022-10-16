@@ -1,1 +1,0 @@
-En la siguiente reunión se llevo a cabo la presentación de bocetos por partes del grupo frontend y en conjunto con los integrantes de ambos grupos llegamos a la conclusión de realizar algunas modificaciones dando así otro enfoque, pero manteniendo el proyecto que fue planteado desde un inicio.

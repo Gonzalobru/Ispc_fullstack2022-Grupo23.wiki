@@ -33,15 +33,15 @@ Se llevaron a cabo por el grupo de trabajo del front-end (Gonzalo, Sofía, Franc
  * Se establecieron logotipo, colores , secciones de la pagina web.
  * Realización del brainstorming
 
-# 14/10 Sprint Retrospective (Sprint-1). 5ta reunión. Duración aproximada: 90 minutos.
+# 14/10 Sprint Retrospective (Sprint-1). 6ta reunión. Duración aproximada: 90 minutos.
 Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavia y Matías) las siguientes actividades:
  * Finalización y revisión final del modelado entidad-relación para la base de datos del sistema.
  * Finalización y revisión  del diagrama de clases UML del sistema.
 
-# 15/10 Sprint Planning (Sprint-1). 6ta reunión. Duración aproximada: 90 minutos.
+# 15/10 Sprint Planning (Sprint-1). 7ta reunión. Duración aproximada: 90 minutos.
 * En la siguiente reunión se llevo a cabo la presentación de bocetos por partes del grupo frontend y en conjunto con los integrantes de ambos grupos llegamos a la conclusión de realizar algunas modificaciones dando así otro enfoque, pero manteniendo el proyecto que fue planteado desde un inicio.
 
-# 16/10 Sprint Retrospective (Sprint-1). 6ta reunión. Duración aproximada: 120 minutos.
+# 16/10 Sprint Retrospective (Sprint-1). 8ta reunión. Duración aproximada: 120 minutos.
 * Se terminó la página web del sitio (en construcción) reflexionando sobre su estructura, temas , colores y logotipo.
 * Se reflexionó sobre las diferentes funcionalidades que llevaría a cabo nuestro sitio web y su impacto en la comunidad de programadores.
 * Se decidió cambiar el nombre de nuestro proyecto a Datask porque nos pareció mas apropiado para los servicios que brindamos para nuestros usuarios.

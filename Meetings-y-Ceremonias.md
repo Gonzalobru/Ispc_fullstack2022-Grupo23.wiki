@@ -20,7 +20,8 @@ Temas de debate:
  
 
 # 11/10 Sprint Planning (Sprint-1). 4ta reunión. Duración aproximada: 50 minutos.
-Temas de debate:
+Temas de debate por el equipo Backend (Jonatan, Gabriel, Flavia y Matías):
+
  * Revisión de diferentes diagramas de clases y esquema de base de datos relacional planteados sobre el proyecto.
  * Planteo y determinación de la división de trabajo en subgrupos para el Back y el Front del sprint-1
  * Actualización del Project

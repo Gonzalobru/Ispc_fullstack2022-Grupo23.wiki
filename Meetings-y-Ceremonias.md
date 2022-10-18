@@ -46,6 +46,10 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 * Se reflexionó sobre las diferentes funcionalidades que llevaría a cabo nuestro sitio web y su impacto en la comunidad de programadores.
 * Se decidió cambiar el nombre de nuestro proyecto a Datask porque nos pareció mas apropiado para los servicios que brindamos para nuestros usuarios.
 
+# 17/10 Sprint Finalización (Sprint-1). 9na Reunión. Duración aproximada: 90 minutos.
+* Se realizaron actualizaciones en github.
+* Actualización en documentos.
+* Debatimos sobre las ventajas y desventajas que tenemos que modificar como integrantes del grupo, para poder llevar a cabo una participación mas activa, más comunicativa, etc sobre los proyectos que tengamos a futuro.
 
 
  

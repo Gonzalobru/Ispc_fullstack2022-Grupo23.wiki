@@ -56,13 +56,20 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 * Consultas y resolución de dudas sobre temas puntuales que contienen las actividades del sprint-2
 * División de actividades (Sprint-a cada integrante del grupo - Lectura y modificación del sprint-2), después de la corrección de la profesora.
 
-# 26/10 Daily Sprint (Sprint-2). 11ra Reunión, Duración aproximada: 90 minutos.
+# 26/10 Daily Sprint (Sprint-2). 11ra Reunión, duración aproximada: 90 minutos.
 * Lectura grupal del material de estudio de MySQL.
 * Practicas grupal sobre el manejo de MySQL.
 
-# 27/10 Daily Sprint (Sprint-2). 12da Reunión, Duración aproximada: 90 minutos.
+# 27/10 Daily Sprint (Sprint-2). 12da Reunión, duración aproximada: 90 minutos.
 * Continuamos con las practicas grupales sobre MySQL.
- 
+
+# 28/10 Daily Sprint (Sprint-2). 13ra Reunión, duración aproximada: 90 minutos. 
+* Practica grupal en el manejo de GitHub y lenguaje HTML.
+* Repaso de videos tutoriales sobre lo temas que practicados. 
+
+# 31/10 Daily Sprint (Sprint-2). 14ta Reunión, duración aproximada: 90 minutos.
+ * Debatimos como grupo sobre las diferentes opciones en la contratación de hosting y dominios para el Sprint.
+* Grupo Backend: se realizó modificaciones en el diagrama de clases.
 
 
 

@@ -68,9 +68,12 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 * Repaso de videos tutoriales sobre lo temas que practicados. 
 
 # 31/10 Daily Sprint (Sprint-2). 14ta Reunión, duración aproximada: 90 minutos.
- * Debatimos como grupo sobre las diferentes opciones en la contratación de hosting y dominios para el Sprint.
+* Debatimos como grupo sobre las diferentes opciones en la contratación de hosting y dominios para el Sprint.
 * Grupo Backend: se realizó modificaciones en el diagrama de clases.
 
+# 01/11 Daily Sprint (Sprint-2). 15ta Reunión, duración 120 minutos.
+* Contratación de Hosting y Dominio.
+ 
 
 
 

@@ -71,9 +71,14 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 * Debatimos como grupo sobre las diferentes opciones en la contratación de hosting y dominios para el Sprint.
 * Grupo Backend: se realizó modificaciones en el diagrama de clases.
 
-# 01/11 Daily Sprint (Sprint-2). 15ta Reunión, duración 120 minutos.
+# 02/11 Daily Sprint (Sprint-2). 15ta Reunión, duración 120 minutos.
 * Contratación de Hosting y Dominio.
- 
+
+# 03/11 Daily Sprint (Sprint-2). 16ta Reunión, duración 120 minutos.
+* Configuración de Hosting y dominio.
+* Actualizaciones en los servicios de Wordpress.
+* Apertura de correo electrónico Gmail, donde subiremos diferentes archivos (imágenes, etc.) que nos serán de utilidad para sitio web.
+
 
 
 

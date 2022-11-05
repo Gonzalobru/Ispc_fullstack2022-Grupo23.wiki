@@ -79,6 +79,14 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 * Actualizaciones en los servicios de Wordpress.
 * Apertura de correo electrónico Gmail, donde subiremos diferentes archivos (imágenes, etc.) que nos serán de utilidad para sitio web.
 
+# 04/11 Daily Sprint (Sprint-2). 17ma Reunión, duración 100 minutos.
+ * 
+ *
+
+# 05/11 Daily Sprint (Sprint-2). 18va Reunión, duración 120 minutos.
+* Generación de usuarios faltantes para el hosting.
+* Búsqueda de plantillas para el sitio web.
+
 
 
 

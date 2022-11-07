@@ -87,8 +87,9 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 * Generación de usuarios faltantes para el hosting.
 * Búsqueda de plantillas para el sitio web.
 
-
-
+# 06/11 Daily Sprint (Sprint-2). 19va Reunión, duración 120 minutos.
+* Realizamos la actividades que están detalladas el en proyecto integrador de SGM. EJ: 
+ - Creación de menú, categorías y subcategorías dentro de la plantilla elegida desde wordpress.
 
 
 ![image](https://user-images.githubusercontent.com/106555545/193149462-37c9688a-9e15-40bd-9487-16593f4afadc.png)

@@ -80,8 +80,7 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 * Apertura de correo electrónico Gmail, donde subiremos diferentes archivos (imágenes, etc.) que nos serán de utilidad para sitio web.
 
 # 04/11 Daily Sprint (Sprint-2). 17ma Reunión, duración 100 minutos.
- * 
- *
+* Inconvenientes con la suba de la pagina web por problemas de compatibilidad en el hostinger  contratado.
 
 # 05/11 Daily Sprint (Sprint-2). 18va Reunión, duración 120 minutos.
 * Generación de usuarios faltantes para el hosting.

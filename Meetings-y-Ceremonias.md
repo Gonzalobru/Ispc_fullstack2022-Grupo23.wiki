@@ -90,6 +90,13 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 * Realizamos las actividades de los apartados de proyecto integrador de SGM. EJ: 
  - Creación de menú, categorías y subcategorías dentro de la plantilla elegida desde wordpress.
 
+# 07/11 Daily Sprint (Sprint-2). 20ma Reunión, duración 120 minutos.
+ * Continuamos con la creación de categorías y etiquetas.
+ * Algunos integrantes del grupo subieron sus cv a portfolio correspondiente.
+ * Intercambiamos ideas sobre el diagrama de uso realizándose en el programa lucidchart.
+
+
+
 
 ![image](https://user-images.githubusercontent.com/106555545/193149462-37c9688a-9e15-40bd-9487-16593f4afadc.png)
 

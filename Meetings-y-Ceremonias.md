@@ -87,7 +87,7 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 * Búsqueda de plantillas para el sitio web.
 
 # 06/11 Daily Sprint (Sprint-2). 19va Reunión, duración 120 minutos.
-* Realizamos la actividades que están detalladas el en proyecto integrador de SGM. EJ: 
+* Realizamos las actividades de los apartados de proyecto integrador de SGM. EJ: 
  - Creación de menú, categorías y subcategorías dentro de la plantilla elegida desde wordpress.
 
 

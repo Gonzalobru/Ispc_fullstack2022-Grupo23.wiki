@@ -95,8 +95,9 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
  * Algunos integrantes del grupo subieron sus cv a portfolio correspondiente.
  * Intercambiamos ideas sobre el diagrama de uso realizándose en el programa lucidchart.
 
-
-
+# 08/11 Daily Sprint (Sprint-2). 21ra Reunión, duración 120 minutos.
+ * Se subieron los cv faltantes al portfolio.
+ * Se realizaron actualizaciones en el wordpress.
 
 ![image](https://user-images.githubusercontent.com/106555545/193149462-37c9688a-9e15-40bd-9487-16593f4afadc.png)
 

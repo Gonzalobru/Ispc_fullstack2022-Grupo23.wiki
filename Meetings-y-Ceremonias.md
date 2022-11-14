@@ -47,7 +47,7 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 * Se decidió cambiar el nombre de nuestro proyecto a Datask porque nos pareció mas apropiado para los servicios que brindamos para nuestros usuarios.
 
 # 17/10 Sprint Restrospective (Sprint-1). 9na Reunión. Duración aproximada: 90 minutos.
-* Se realizaron actualizaciones en github.
+* Se realizaron actualizaciones en GitHub.
 * Actualización en documentos.
 * Debatimos sobre las ventajas y desventajas que tenemos que modificar como integrantes del grupo, para poder llevar a cabo una participación mas activa, más comunicativa, etc sobre los proyectos que tengamos a futuro.
 
@@ -76,11 +76,11 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 
 # 03/11 Daily Sprint (Sprint-2). 16ta Reunión, duración 120 minutos.
 * Configuración de Hosting y dominio.
-* Actualizaciones en los servicios de Wordpress.
+* Actualizaciones en los servicios de WordPress.
 * Apertura de correo electrónico Gmail, donde subiremos diferentes archivos (imágenes, etc.) que nos serán de utilidad para sitio web.
 
 # 04/11 Daily Sprint (Sprint-2). 17ma Reunión, duración 100 minutos.
-* Inconvenientes con la suba de la pagina web por problemas de compatibilidad en el hostinger  contratado.
+* Inconvenientes con la suba de la pagina web por problemas de compatibilidad en el Hostinger contratado.
 
 # 05/11 Daily Sprint (Sprint-2). 18va Reunión, duración 120 minutos.
 * Generación de usuarios faltantes para el hosting.
@@ -88,16 +88,22 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
 
 # 06/11 Daily Sprint (Sprint-2). 19va Reunión, duración 120 minutos.
 * Realizamos las actividades de los apartados de proyecto integrador de SGM. EJ: 
- - Creación de menú, categorías y subcategorías dentro de la plantilla elegida desde wordpress.
+ - Creación de menú, categorías y subcategorías dentro de la plantilla elegida desde WordPress.
 
 # 07/11 Daily Sprint (Sprint-2). 20ma Reunión, duración 120 minutos.
  * Continuamos con la creación de categorías y etiquetas.
  * Algunos integrantes del grupo subieron sus cv a portfolio correspondiente.
- * Intercambiamos ideas sobre el diagrama de uso realizándose en el programa lucidchart.
+ * Intercambiamos ideas sobre el diagrama de uso realizándose en el programa DRAW.IO.
 
 # 08/11 Daily Sprint (Sprint-2). 21ra Reunión, duración 120 minutos.
  * Se subieron los cv faltantes al portfolio.
  * Se realizaron actualizaciones en el wordpress.
+
+# 10/11 Daily Sprint (Sprint-2). 22da Reunión, duración 120 minutos.
+* Actualizaciones de plantilla wordpress.
+* 
+
+
 
 ![image](https://user-images.githubusercontent.com/106555545/193149462-37c9688a-9e15-40bd-9487-16593f4afadc.png)
 

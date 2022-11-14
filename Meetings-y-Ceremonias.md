@@ -106,5 +106,9 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
  * Reorganización de archivos y carpetas en GitHub.
  * Grabación de video con la participación de los integrantes del grupo para cierre de proyecto.
  * Realizamos revisión final al proyecto para verificar que estén las consignadas respectadas tal cual lo solicita la presentación.
+ * Realizamos una reflexión sobre los puntos altos y bajos sobre nuestra metodología de trabajo y apuntamos nuevas estrategias para los desafíos del 
+   próximo sprint.
+
+
 ![image](https://user-images.githubusercontent.com/106555545/193149462-37c9688a-9e15-40bd-9487-16593f4afadc.png)
 

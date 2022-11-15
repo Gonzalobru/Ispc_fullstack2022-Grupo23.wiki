@@ -109,6 +109,10 @@ Se llevaron a cabo por el grupo de trabajo del Back-end (Jonatan, Gabriel, Flavi
  * Realizamos una reflexión sobre los puntos altos y bajos sobre nuestra metodología de trabajo y apuntamos nuevas estrategias para los desafíos del 
    próximo sprint.
 
+Link de video demo "Presentación Final de Proyecto"
+https://www.youtube.com/watch?v=XWnArLHkJe8&ab_channel=FranciscoJunco 
+
 
 ![image](https://user-images.githubusercontent.com/106555545/193149462-37c9688a-9e15-40bd-9487-16593f4afadc.png)
+
 
